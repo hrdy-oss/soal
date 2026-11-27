@@ -1,0 +1,72 @@
+[
+  {
+    "kategori": "Matematika",
+    "pertanyaan": "Nilai x dari persamaan 2x + 3 = 11 adalah ...",
+    "pilihan": { "A": "2", "B": "3", "C": "4", "D": "5", "E": "8" },
+    "jawaban_benar": "C",
+    "pembahasan": "2x + 3 = 11, kurangi kedua ruas dengan 3 sehingga 2x = 8, lalu bagi dengan 2 sehingga x = 4."
+  },
+  {
+    "kategori": "Matematika",
+    "pertanyaan": "Luas persegi dengan panjang sisi 7 cm adalah ...",
+    "pilihan": { "A": "14 cm²", "B": "28 cm²", "C": "49 cm²", "D": "36 cm²", "E": "42 cm²" },
+    "jawaban_benar": "C",
+    "pembahasan": "Luas persegi = sisi × sisi = 7 × 7 = 49 cm²."
+  },
+  {
+    "kategori": "Matematika",
+    "pertanyaan": "Hasil dari 3³ adalah ...",
+    "pilihan": { "A": "9", "B": "27", "C": "81", "D": "6", "E": "12" },
+    "jawaban_benar": "B",
+    "pembahasan": "3³ = 3 × 3 × 3 = 27."
+  },
+  {
+    "kategori": "Bahasa Indonesia",
+    "pertanyaan": "Sinonim dari kata 'indah' adalah ...",
+    "pilihan": { "A": "jelek", "B": "elok", "C": "buruk", "D": "kasar", "E": "biasa" },
+    "jawaban_benar": "B",
+    "pembahasan": "Sinonim adalah kata dengan makna yang sama. 'Elok' berarti indah, sedangkan pilihan lain bermakna kebalikan atau tidak sesuai."
+  },
+  {
+    "kategori": "Bahasa Indonesia",
+    "pertanyaan": "Penulisan kata yang sesuai KBBI adalah ...",
+    "pilihan": { "A": "apotik", "B": "apotek", "C": "praktek", "D": "sistim", "E": "resiko" },
+    "jawaban_benar": "B",
+    "pembahasan": "Bentuk baku dari kata tersebut adalah 'apotek'. Bentuk 'apotik', 'praktek', 'sistim', dan 'resiko' termasuk tidak baku."
+  },
+  {
+    "kategori": "Dasar TKJ",
+    "pertanyaan": "Perangkat yang menghubungkan beberapa jaringan dan meneruskan paket data berdasarkan alamat IP adalah ...",
+    "pilihan": { "A": "Switch", "B": "Hub", "C": "Router", "D": "Modem", "E": "Repeater" },
+    "jawaban_benar": "C",
+    "pembahasan": "Router bekerja di lapisan jaringan (layer 3) dan meneruskan paket berdasarkan alamat IP ke jaringan tujuan."
+  },
+  {
+    "kategori": "Dasar TKJ",
+    "pertanyaan": "Protokol yang mengubah nama domain menjadi alamat IP adalah ...",
+    "pilihan": { "A": "DHCP", "B": "DNS", "C": "HTTP", "D": "FTP", "E": "SMTP" },
+    "jawaban_benar": "B",
+    "pembahasan": "DNS (Domain Name System) menerjemahkan nama domain, misalnya example.com, menjadi alamat IP."
+  },
+  {
+    "kategori": "Dasar TKJ",
+    "pertanyaan": "Panjang maksimal satu segmen kabel UTP untuk jaringan Ethernet adalah sekitar ...",
+    "pilihan": { "A": "50 m", "B": "100 m", "C": "200 m", "D": "500 m", "E": "1 km" },
+    "jawaban_benar": "B",
+    "pembahasan": "Standar Ethernet menetapkan panjang maksimal sekitar 100 meter per segmen kabel UTP."
+  },
+  {
+    "kategori": "Pemrograman",
+    "pertanyaan": "Di JavaScript, kata kunci untuk mendeklarasikan variabel yang nilainya tidak boleh diubah adalah ...",
+    "pilihan": { "A": "var", "B": "let", "C": "const", "D": "static", "E": "final" },
+    "jawaban_benar": "C",
+    "pembahasan": "const membuat konstanta. Nilainya tidak bisa diubah setelah diberikan. Variabel dengan const tetap bisa diubah isinya jika berupa objek atau array."
+  },
+  {
+    "kategori": "Pemrograman",
+    "pertanyaan": "Struktur data yang bekerja dengan prinsip LIFO (last in, first out) adalah ...",
+    "pilihan": { "A": "Queue", "B": "Stack", "C": "Array", "D": "Linked list", "E": "Tree" },
+    "jawaban_benar": "B",
+    "pembahasan": "Stack mengambil data yang terakhir masuk lebih dulu. Queue bekerja dengan prinsip FIFO."
+  }
+]
